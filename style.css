@@ -102,3 +102,9 @@ body {
   transition: 0.2s;
   color: var(--fondo);
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .social-links__item:active {
+    transition: none;
+  }
+}
